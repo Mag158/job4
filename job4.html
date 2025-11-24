@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>原创小说交流会 · Writer's Salon</title>
+    <style>
+        .page {
+            display: inline-block;
+            background-color: #F0E8FF; /* 薄雾紫 */
+            box-shadow: 0 0 30px rgba(80, 58, 35, 0.25);
+            text-align: left;
+            max-width: 720px;
+            padding: 20px;
+            margin: 20px auto;
+            font-family: "Microsoft YaHei", sans-serif;
+        }
+        
+        /* 后代选择器 */
+        div table a {
+            text-decoration: none;
+            color: #6a0dad;
+        }
+        
+        /* 链接伪类 */
+        a:link {
+            color: #6a0dad;
+        }
+        a:visited {
+            color: #4b0082;
+        }
+        a:hover {
+            color: #ff4500;
+            text-decoration: underline;
+        }
+        a:active {
+            color: #8b0000;
+        }
+        
+        /* 并集选择器 */
+        h1, h2, h3, h4, h5, h6 {
+            color: #2c0352;
+            font-family: "Microsoft YaHei", sans-serif;
+        }
+        
+        /* ID选择器 */
+        p#intro {
+            font-weight: bold;
+            color: #8a2be2;
+            font-size: 1.1em;
+        }
+        
+        /* 带类名的链接 */
+        a.red {
+            color: #d40078;
+            font-weight: bold;
+        }
+        a.blue {
+            color: #4169e1;
+            font-weight: bold;
+        }
+        
+        /* 伪元素 */
+        p::first-letter {
+            font-size: 1.2em;
+            font-weight: bold;
+            color: #6a0dad;
+        }
+        div.notice::first-line {
+            font-weight: bold;
+            color: #4b0082;
+        }
+        
+        /* 表格样式 */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+        th, td {
+            border: 1px solid #cccccc;
+            padding: 8px;
+            text-align: left;
+        }
+        th {
+            background-color: #e6d9f7;
+        }
+        
+        /* 公告区样式 */
+        .notice {
+            background-color: #f5f0ff;
+            padding: 15px;
+            border-left: 4px solid #8a2be2;
+            margin-top: 20px;
+        }
+        
+        /* 区域样式 */
+        .section {
+            margin-bottom: 30px;
+        }
+        
+        /* 特殊样式 */
+        .writing-theme {
+            font-style: italic;
+            color: #6a0dad;
+        }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <!-- 顶部标题区 -->
+        <div class="section">
+            <h1>原创小说交流会 · Writer's Salon</h1>
+        </div>
+        
+        <!-- 活动介绍区 -->
+        <div class="section">
+            <h2 id="intro">活动介绍</h2>
+            <p>欢迎来到原创小说交流会，这里是创作者的天堂！无论您是经验丰富的作家，还是刚刚开始创作旅程的新手，这里都是您展示作品、交流创作心得、激发创作灵感的理想场所。</p>
+            <p>在我们的交流会上，您将有机会与其他创作者分享您的故事，获得宝贵的反馈，并从他人的作品中汲取灵感。我们相信，每一个伟大的小说创作都始于一次勇敢的分享。</p>
+            <p>我们每月举办两次活动，每次都有不同的主题和讨论重点。从人物塑造到情节设计，从世界观构建到对话写作，我们涵盖小说创作的方方面面。</p>
+            <p id="intro">重要提示：请参与者提前准备一篇短篇作品或作品片段（不超过2000字）用于交流会分享。</p>
+        </div>
+        
+        <!-- 活动报名信息表格区 -->
+        <div class="section">
+            <h3>已报名创作者</h3>
+            <table>
+                <tr>
+                    <th>姓名/笔名</th>
+                    <th>作品类型</th>
+                    <th>创作经验</th>
+                </tr>
+                <tr>
+                    <td>林墨</td>
+                    <td>奇幻</td>
+                    <td>3年</td>
+                </tr>
+                <tr>
+                    <td>苏雨</td>
+                    <td>现实</td>
+                    <td>5年</td>
+                </tr>
+                <tr>
+                    <td>陈风</td>
+                    <td>悬疑</td>
+                    <td>2年</td>
+                </tr>
+                <tr>
+                    <td>ShadowInk</td>
+                    <td>科幻</td>
+                    <td>4年</td>
+                </tr>
+                <tr>
+                    <td>王梦</td>
+                    <td>言情</td>
+                    <td>1年</td>
+                </tr>
+            </table>
+        </div>
+        
+        <!-- 页面链接区 -->
+        <div class="section">
+            <div>
+                <a class="red" href="https://hongchenwusdnu.github.io/bookstore/job4.html">查看往期创作分享</a>
+                <br>
+                <a class="blue" href="job3.html">在线咨询写作技巧</a>
+            </div>
+        </div>
+        
+        <!-- 底部公告区 -->
+        <div class="notice">
+            <p>公告：下期交流会主题为"奇幻世界的构建"，请有意分享的创作者提前准备相关作品。<br>时间：本周六下午2点，地点：文学社活动室</p>
+            <p>公告：本社团与市作家协会合作，优秀作品将有机会推荐至《青年文学》杂志发表。<br>请有意投稿的成员于本月25日前提交作品</p>
+            <p>公告：为鼓励创作，我们将举办季度创作比赛，获奖作品将获得奖金与出版机会。<br>详情请关注社团公告栏或咨询负责人</p>
+        </div>
+    </div>
+</body>
+</html>
